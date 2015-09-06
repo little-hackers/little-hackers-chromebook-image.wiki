@@ -1,5 +1,5 @@
 #Welcome to how to restore unity and crouton.
-
+0. Click on this link. http://goo.gl/fd3zc
 1. Put a USB that has the data of Unity
 2. Move the file into your downloads
 3. Go to the crosh page with ctrl+alt+t
